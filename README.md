@@ -53,7 +53,17 @@ A Flutter application that helps users monitor and track their health readings i
 ![Heart Rate](assets/history_heart.png)
 
 ---
+---
 
+## 🗄 Database (Supabase)
+
+This project uses Supabase for authentication and storing health readings.
+
+### 🔐 Authentication Users
+![Supabase Users](assets/supabase_users.png)
+
+### 📊 Readings Table
+![Supabase Table](assets/supabase_table.png)
 ## 🚀 Getting Started
 
 1. Clone the repository:
