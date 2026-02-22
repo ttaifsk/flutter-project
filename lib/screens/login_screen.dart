@@ -80,7 +80,7 @@ class _LoginScreenState extends State<LoginScreen> {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                // Icon + Title (بسيط)
+                // Icon + Title 
                 const Icon(
                   Icons.health_and_safety,
                   size: 64,
@@ -97,7 +97,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
                 const SizedBox(height: 24),
 
-                // Card بسيط
+                // Card 
                 Material(
                   elevation: 10,
                   borderRadius: BorderRadius.circular(26),

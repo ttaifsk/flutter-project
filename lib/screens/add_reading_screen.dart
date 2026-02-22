@@ -146,7 +146,7 @@ class _AddReadingScreenState extends State<AddReadingScreen> {
           : (_) {
               setState(() {
                 type = value;
-                // تنظيف الحقول عند تغيير النوع
+                
                 v1.clear();
                 v2.clear();
               });

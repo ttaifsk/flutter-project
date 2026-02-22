@@ -21,13 +21,13 @@ class _HistoryScreenState extends State<HistoryScreen> {
   IconData _iconForType(String type) {
     switch (type) {
       case 'sugar':
-        return Icons.opacity; // قطرة (سكر)
+        return Icons.opacity; 
       case 'pressure':
-        return Icons.monitor_heart; // مراقبة/نبض (ضغط)
+        return Icons.monitor_heart; 
       case 'heart':
-        return Icons.favorite; // قلب (نبض)
+        return Icons.favorite; 
       default:
-        return Icons.analytics; // عام
+        return Icons.analytics; 
     }
   }
 
@@ -57,7 +57,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
         padding: const EdgeInsets.all(16),
         child: Column(
           children: [
-            // فلتر بشكل Card
+            // Card
             Material(
               elevation: 6,
               borderRadius: BorderRadius.circular(18),
@@ -124,7 +124,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
                           child: InkWell(
                             borderRadius: BorderRadius.circular(20),
                             onTap: () {
-                              // لو تبين لاحقاً تفتحين صفحة تفاصيل للقراءة
+                              
                               // Navigator.push(...)
                             },
                             child: Padding(
@@ -132,7 +132,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
                               child: Row(
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
-                                  // دائرة أيقونة
+                                  
                                   Container(
                                     padding: const EdgeInsets.all(12),
                                     decoration: BoxDecoration(
@@ -143,7 +143,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
                                   ),
                                   const SizedBox(width: 12),
 
-                                  // محتوى ReadingCard نفسه
+                                  // ReadingCard 
                                   Expanded(
                                     child: ReadingCard(
                                       type: r.type,

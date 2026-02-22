@@ -1,17 +1,59 @@
-# health_tracker
+# 🏥 Health Tracker App
 
-A new Flutter project.
+A Flutter application that helps users monitor and track their health readings in a simple and organized way.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🔐 User Authentication (Login & Create Account)
+- 🩸 Add Blood Sugar readings
+- 🫀 Add Blood Pressure readings
+- ❤️ Add Heart Rate readings
+- 📜 View history of all readings
+- 🔎 Filter history by type
+- 🗑 Delete readings
+- 🎨 Modern and clean UI design
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# flutter-project
+## 🛠 Technologies Used
+
+- Flutter
+- Dart
+- Supabase (Authentication & Database)
+- Material Design
+
+---
+
+## 📸 App Screenshots
+
+### 🔐 Login Screen
+![Login](assets/login.png)
+
+### 📝 Create Account
+![Create Account](assets/signin.png)
+
+### 📊 Dashboard
+![Dashboard](assets/dashboard.png)
+
+### ➕ Add Reading
+![Add Reading](assets/readings.png)
+
+### 📜 History (All)
+![History All](assets/history_all.png)
+
+### 🩸 Blood Sugar Filter
+![Blood Sugar](assets/history_suger.png)
+
+### 🫀 Blood Pressure Filter
+![Blood Pressure](assets/history_presure.png)
+
+### ❤️ Heart Rate Filter
+![Heart Rate](assets/history_heart.png)
+
+---
+
+## 🚀 Getting Started
+
+1. Clone the repository:

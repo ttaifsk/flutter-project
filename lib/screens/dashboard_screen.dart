@@ -54,7 +54,7 @@ class DashboardScreen extends StatelessWidget {
 
               const Icon(
                 Icons.analytics,
-                size: 70, // كبّرنا الأيقونة شوي
+                size: 70, //
                 color: Color.fromARGB(255, 180, 159, 216),
               ),
 
@@ -79,7 +79,7 @@ class DashboardScreen extends StatelessWidget {
 
               SizedBox(
                 width: double.infinity,
-                height: 55, // 🔥 زر أكبر
+                height: 55, // 
                 child: ElevatedButton.icon(
                   icon: const Icon(Icons.add, size: 22),
                   label: const Text(
@@ -102,7 +102,7 @@ class DashboardScreen extends StatelessWidget {
 
               SizedBox(
                 width: double.infinity,
-                height: 55, // 🔥 زر أكبر
+                height: 55, // 
                 child: OutlinedButton.icon(
                   icon: const Icon(Icons.history, size: 22),
                   label: const Text(
@@ -110,7 +110,7 @@ class DashboardScreen extends StatelessWidget {
                     style: TextStyle(fontSize: 16),
                   ),
                   style: OutlinedButton.styleFrom(
-                    elevation: 4, // شادو خفيف
+                    elevation: 4, // 
                     shadowColor: Colors.black26,
                   ),
                   onPressed: () => Navigator.push(
